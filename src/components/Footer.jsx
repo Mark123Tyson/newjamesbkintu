@@ -39,7 +39,7 @@ export default function Footer() {
       </p>
       <div style={styles.divider} />
       
-      <a  href="https://marktyson.netlify.app/"
+      <a  href="https://marktyson.vercel.app/"
         target="_blank"
         rel="noopener noreferrer"
         style={styles.devLink}
